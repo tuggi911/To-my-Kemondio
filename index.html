@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8e8e5">
+<title>To My Kemondio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#f4d8d5;--rose:#c77e83;--deep:#754b55;--cream:#fffaf3;--ink:#533d42}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;overflow-x:hidden}
+button{font:inherit}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:34px 22px;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 20%,#fff7f1 0 10%,transparent 35%),linear-gradient(145deg,#f9e8e5,#f5d9d7 55%,#fff5e9)}
+.hero:before,.hero:after{content:"✿";position:absolute;color:#c77e83;opacity:.28;font-size:90px}
+.hero:before{top:7%;left:7%;transform:rotate(-18deg)}.hero:after{bottom:8%;right:8%;font-size:115px;transform:rotate(20deg)}
+.float{position:absolute;color:#c77e83;opacity:.45;animation:drift 7s ease-in-out infinite;font-size:22px}
+.f1{top:18%;right:18%}.f2{bottom:23%;left:13%;animation-delay:1.5s}.f3{top:65%;right:9%;animation-delay:3s}
+@keyframes drift{50%{transform:translateY(-18px) rotate(12deg)}}
+.hero-inner{max-width:650px;position:relative;z-index:1}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:#9c646c}
+h1,h2{font-family:"Playfair Display",serif;font-weight:500}
+.hero h1{font-size:clamp(3.5rem,12vw,6.8rem);line-height:1;margin:16px 0;color:var(--deep)}
+.hero p{font-size:1rem;line-height:1.8;max-width:390px;margin:18px auto 30px;color:#795e62}
+.primary{border:0;border-radius:999px;background:var(--deep);color:#fffaf5;padding:15px 27px;letter-spacing:.06em;font-weight:700;box-shadow:0 10px 25px #754b552b;cursor:pointer;transition:.2s}
+.primary:hover{transform:translateY(-3px);background:#8d5b65}
+section{padding:78px 20px;max-width:980px;margin:auto}
+.section-kicker{text-align:center;color:#b2767b;text-transform:uppercase;letter-spacing:.2em;font-size:.7rem}
+h2{text-align:center;font-size:clamp(2.1rem,7vw,3.3rem);color:var(--deep);margin:10px 0 28px}
+.intro{text-align:center;max-width:600px;margin:0 auto 36px;line-height:1.8;color:#806a6b}
+.paper{max-width:760px;margin:auto;background:#fffdf8;padding:clamp(25px,6vw,58px);border:1px solid #f0e2d8;box-shadow:0 18px 50px #78515a12;position:relative}
+.paper:before{content:"❀";position:absolute;right:22px;top:12px;color:#d8a0a0;font-size:25px}
+.letter-title{font-family:"Caveat",cursive;font-size:2.1rem;color:#a66d75;margin:0 0 22px}
+.letter-body{font-size:1rem;line-height:1.95;white-space:pre-line;color:#59474a}
+.signature{font-family:"Caveat",cursive;font-size:1.8rem;color:#a66d75;margin-top:22px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;max-width:760px;margin:36px auto 0}
+.polaroid{background:white;padding:12px 12px 18px;box-shadow:0 12px 30px #6f4a4a18;transform:rotate(-2deg);transition:.25s}
+.polaroid:nth-child(2){transform:rotate(2deg);margin-top:28px}
+.polaroid:hover{transform:rotate(0) translateY(-5px)}
+.polaroid img{width:100%;height:360px;object-fit:cover;display:block;background:#f2e5e1}
+.caption{text-align:center;font-family:"Caveat",cursive;font-size:1.45rem;color:#80545b;padding-top:12px}
+.love-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;max-width:760px;margin:34px auto}
+.love-card{background:#fff7f2;border:1px solid #f0dfd9;border-radius:18px;padding:23px;text-align:center;min-height:150px}
+.love-card .icon{font-size:1.7rem}.love-card h3{font-family:"Playfair Display",serif;color:#80545b;font-size:1.2rem;margin:10px 0 6px}.love-card p{font-size:.9rem;line-height:1.65;color:#806a6b;margin:0}
+.closing{background:linear-gradient(140deg,#f7e3e0,#fff4e9);max-width:none;text-align:center;padding:78px 20px}
+.closing-inner{max-width:650px;margin:auto}.closing h2{margin-bottom:15px}.closing p{line-height:1.9;color:#755c61}
+.from{font-family:"Caveat",cursive;font-size:2rem;color:#a66d75;margin-top:24px}
+.music{position:fixed;right:16px;bottom:16px;z-index:10;display:flex;align-items:center;gap:10px;background:#fffaf3ed;border:1px solid #e8d4d0;border-radius:999px;padding:8px 13px 8px 9px;box-shadow:0 8px 28px #56363b20;backdrop-filter:blur(8px)}
+.music button{border:0;border-radius:50%;width:38px;height:38px;background:var(--deep);color:white;cursor:pointer;font-size:1rem}
+.music span{font-size:.78rem;color:#76565d}
+#yt-player{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;left:-9999px}
+footer{text-align:center;padding:28px 16px;color:#a47b7e;font-size:.8rem}
+@media(max-width:600px){section{padding:60px 18px}.gallery{gap:13px}.polaroid{padding:8px 8px 13px}.polaroid img{height:240px}.caption{font-size:1.15rem}.love-grid{gap:10px}.love-card{padding:17px 12px;min-height:160px}.love-card p{font-size:.83rem}.music{right:10px;bottom:10px}.paper{padding:27px 22px}.letter-body{font-size:.94rem;line-height:1.85}}
+@media(max-width:380px){.polaroid img{height:205px}.caption{font-size:1rem}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <span class="float f1">♡</span><span class="float f2">✿</span><span class="float f3">♡</span>
+  <div class="hero-inner">
+    <div class="eyebrow">A little something made with love</div>
+    <h1>Hey Masitsa</h1>
+    <p>I made something for you. Take your time going through it.</p>
+    <button class="primary" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">VUNGUA VAAA ❤️</button>
+  </div>
+</header>
+
+<section id="letter">
+  <div class="section-kicker">A letter from my heart</div>
+  <h2>To My Msupaaa</h2>
+  <div class="paper">
+    <p class="letter-title">My favourite person,</p>
+    <div class="letter-body">I've been trying to find the right words to explain what you've done to me, and tbh, I don't think I'll ever find  them. But I'll try anyway😌😌
+
+You see, before you, I wasn't always the easiest person when it came to emotions. I had my fears, my doubts and my own understanding of what relationships were supposed to look like. And trust me 😮‍💨😌I wasn't always comfortable expressing how I felt, and perhaps a part of me had gotten used to keeping certain things to myself.
+
+Then you came along🥹😝
+
+And somehow, without even realising it, you started changing things about me.
+
+You showed me that I could be loved without constantly worrying about whether I was enough.☺️You showed me that being in a relationship didn't have to mean carrying endless doubts or wondering where I stood in someone's life🥹
+
+You made love feel a little less frightening.
+
+You made me softer, babe🙂‍↕️. You made me realise that there's nothing embarrassing about being vulnerable, about missing someone, about wanting to hear their voice or about admitting that someone has become an important part of your everyday life.
+
+And I hope you know that I love the little things about you just as much as I love the bigger ones😘
+
+I love how you talk to me. I love how you can turn an ordinary conversation into something I never want to end. I love how excited you get when I tell you I'm coming to visit😝😝. There's something about knowing that someone is looking forward to seeing you that makes your heart feel incredibly full❤️‍🩹❤️‍🩹
+
+And the way you behave when you miss me? I hope you never stop doing that. Because even when we're apart, you somehow find ways to make me feel wanted☺️
+
+Sometimes I wish you could see yourself through my eyes jooh, even just for a moment. Maybe then you'd understand why the smallest things you do mean so much to me.
+
+But there's another thing I treasure about us.
+
+Our conversations.
+
+The ones where we talk about our pasts, our experiences, our fears, our present lives and everything in between. I love that we get to know each other beyond the obvious things. I love learning about the person you were before I came into your life and understanding the person you're becoming.
+
+I don't just want to know the girl who laughs, gets excited and talks endlessly. I want to know the girl who has difficult days, who overthinks, who has fears and who sometimes doesn't have the words to explain what she's feeling.
+
+I want to know all the different versions of you.
+
+Because loving you, to me, isn't just about enjoying the beautiful parts. It's also about making room for the parts of you that you might not always know how to show.
+
+And babe, I hope you understand that you've become more than just someone I love.
+
+You've become someone I look forward to telling things to. Someone whose voice can make an ordinary day feel better. Someone I can have the deepest conversations with and still laugh about the most ridiculous things five minutes later.
+
+You've become a place I feel at home.
+
+And perhaps that's one of the most beautiful things you've done to me. You've made me feel like I'm exactly where I'm supposed to be.
+
+I won't pretend to know everything about love. I'm still learning, still growing and still figuring out how to be the best version of myself. But if there's one thing you've taught me, it's that love can be gentle. It can be patient. It can make someone feel safe enough to let their guard down.
+
+I hope I get to keep experiencing that with you.
+
+I hope we never run out of things to talk about. I hope you never lose that excitement when I tell you I'm coming to see you. I hope there are countless more conversations, visits, laughs and memories waiting for us.
+
+And whenever you wonder what you've done to me, I hope you remember this:
+
+You took someone who wasn't always comfortable with vulnerability and gave him reasons to open up.
+
+You took someone who had his own worries about love and showed him that it could feel peaceful.😌
+
+You made someone feel wanted, appreciated and, most importantly, loved.🫴🏾❣️
+
+I don't know if you realise how much of a difference you've made in my life, but I hope this letter gives you even the smallest look of it.
+
+Thank you for being you, Masitsa❣️.
+
+And thank you for making it so easy to love you.</div>
+    <div class="signature">Your katuggi</div>
+  </div>
+</section>
+
+<section id="memories">
+  <div class="section-kicker">Little moments, big feelings</div>
+  <h2>Our Little Memories</h2>
+  <p class="intro">A couple of moments I get to keep close. Even the simplest pictures mean a lot when it's you and me.</p>
+  <div class="gallery">
+    <div class="polaroid"><img src="images/memory-1.jpeg" alt="A black and white mirror photo of us"><div class="caption">Just us being us ♡</div></div>
+    <div class="polaroid"><img src="images/memory-2.jpeg" alt="A happy selfie together"><div class="caption">My favourite kind of picture ☺</div></div>
+  </div>
+</section>
+
+<section id="reasons">
+  <div class="section-kicker">A few of the many reasons</div>
+  <h2>Things I Love About You</h2>
+  <div class="love-grid">
+    <article class="love-card"><div class="icon">🌷</div><h3>Your caring heart</h3><p>The way you care, notice the little things and make people feel loved.</p></article>
+    <article class="love-card"><div class="icon">💬</div><h3>Your talkative side</h3><p>I could listen to you talk for ages. Somehow, even ordinary conversations become my favourite.</p></article>
+    <article class="love-card"><div class="icon">🥹</div><h3>Your excitement</h3><p>How happy you get when I tell you I'm coming to see you. I hope that never changes.</p></article>
+    <article class="love-card"><div class="icon">🫶🏾</div><h3>The way you miss me</h3><p>Even when we're apart, you find little ways to make me feel wanted and close to you.</p></article>
+    <article class="love-card" style="grid-column:1/-1"><div class="icon">🏡</div><h3>You feel like home</h3><p>With you, I get that feeling that I'm exactly where I'm supposed to be.</p></article>
+  </div>
+</section>
+
+<section class="closing" id="end">
+  <div class="closing-inner">
+    <div class="section-kicker">One last thing</div>
+    <h2>My Masitsa, always. ♡</h2>
+    <p>If you ever forget how loved you are, come back to this little corner and let it remind you. I am grateful for you, for us, and for every memory we still get to make. Keep being you, my girl. I love you.</p>
+    <div class="from">With all my love,<br>Your Kababa ♡</div>
+  </div>
+</section>
+
+<div id="yt-player"></div>
+<div class="music"><button id="music-toggle" aria-label="Play music">▶</button><span id="music-label">Empty Space · James Arthur</span></div>
+<footer>Made with love, just for Masitsa ♡</footer>
+<script>
+let player, ready=false, playing=false;
+const btn=document.getElementById('music-toggle');
+const label=document.getElementById('music-label');
+function onYouTubeIframeAPIReady(){
+  player=new YT.Player('yt-player',{height:'1',width:'1',videoId:'0VD9x50vh8o',
+    playerVars:{playsinline:1,controls:0,loop:1,playlist:'0VD9x50vh8o'},
+    events:{onReady:()=>{ready=true;},onStateChange:(e)=>{if(e.data===YT.PlayerState.ENDED){player.playVideo();}}}});
+}
+btn.addEventListener('click',()=>{
+  if(!ready){label.textContent='Loading song…';return;}
+  if(!playing){player.playVideo();playing=true;btn.textContent='Ⅱ';btn.setAttribute('aria-label','Pause music');label.textContent='Now playing · Empty Space';}
+  else{player.pauseVideo();playing=false;btn.textContent='▶';btn.setAttribute('aria-label','Play music');label.textContent='Empty Space · James Arthur';}
+});
+const api=document.createElement('script');api.src='https://www.youtube.com/iframe_api';document.head.appendChild(api);
+</script>
+</body>
+</html>
